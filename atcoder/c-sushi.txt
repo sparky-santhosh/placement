@@ -1,0 +1,26 @@
+
+code:
+n,m=input().split()
+n=int(n)
+m=int(m)
+a=[]
+b=[]
+l=input().split()
+for i in l:
+  a.append(int(i))
+l=input().split()
+for j in l:
+  b.append(int(j))
+a.sort()
+b.sort()
+c=0
+i=0
+j=0
+while(i<n and j<m):
+  if(b[j]<=2*a[i]):
+    c+=1
+    i+=1
+    j+=1
+  else:
+    i+=1
+print(c)

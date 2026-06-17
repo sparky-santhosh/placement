@@ -1,0 +1,15 @@
+n=int(input())
+l=input().split()
+l=[int(x) for x in l]
+f=1
+if n==0:
+  print(0)
+  f=0
+step=[0]*n
+step[1]=abs(l[1]-l[0])
+for i in range(2,n):
+  a=abs(l[i]-l[i-1])+step[i-1]
+  b=abs(l[i]-l[i-2])+step[i-2]
+  step[i]=min(a,b)
+if f:
+  print(step[n-1])
